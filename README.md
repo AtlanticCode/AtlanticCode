@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/atlanticcode/.github/main/profile/banner.svg" alt="Atlantic Code, software hecho en Canarias" width="100%">
+  <img src="https://raw.githubusercontent.com/AtlanticCode/AtlanticCode/main/profile/banner.svg" alt="Atlantic Code, software hecho en Canarias" width="100%">
 </p>
 
 **Atlantic Code** crea apps y webs a medida para pymes y autónomos, con trato directo y lenguaje claro. Trabajamos desde las Islas Canarias.
